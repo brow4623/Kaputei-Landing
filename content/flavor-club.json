@@ -1,0 +1,15 @@
+{
+  "heading": "Get Kaputei Email Updates",
+  "description": "Receive product updates, recipes, and Kaputei news by email.",
+  "consentText": "I agree to receive marketing emails from Kaputei Farm Products. I can unsubscribe at any time.",
+  "consentVersion": "v1.0-2025-05",
+  "successMessage": "Thanks for joining the Kaputei email list.",
+  "categoryOptions": [
+    "Sauces",
+    "Jams & Preserves",
+    "Pickles & Chutneys",
+    "Teas",
+    "Hotels & Catering",
+    "All Kaputei products"
+  ]
+}

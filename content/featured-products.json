@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "name": "Choma Sauce",
+      "useCase": "For grilled meat, dips, and marinades",
+      "image": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600",
+      "shopifyPath": "/products/choma-sauce",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Barbecue Sauce",
+      "useCase": "For grilling, dipping, basting, or marinating",
+      "image": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600",
+      "shopifyPath": "/products/barbecue-sauce",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Cheese Sauce",
+      "useCase": "For nachos, fries, burgers, and pasta",
+      "image": "https://kaputeishop.com/cdn/shop/files/CheeseSauce375g.jpg?width=600",
+      "shopifyPath": "/products/cheese-sauce",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Chilli Sauce",
+      "useCase": "For drizzling, dipping, or marinating",
+      "image": "https://kaputeishop.com/cdn/shop/files/Chilli_Sauce_250g_Front_View.jpg?width=600",
+      "shopifyPath": "/products/chilli-sauce",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Passion Fruit Chutney",
+      "useCase": "For grilled meats, samosas, or cheese platters",
+      "image": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=600",
+      "shopifyPath": "/products/chutney",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Strawberry Jam",
+      "useCase": "For bread, pancakes, yoghurt, or baking",
+      "image": "https://kaputeishop.com/cdn/shop/files/StrawberryJam400g.jpg?width=600",
+      "shopifyPath": "/products/jams",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Honey",
+      "useCase": "For tea, breakfast, and everyday pantry use",
+      "image": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+      "shopifyPath": "/products/honey",
+      "price": "",
+      "badge": ""
+    },
+    {
+      "name": "Basil Pesto",
+      "useCase": "For pasta, sandwiches, grilled meals, or pizza",
+      "image": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=600",
+      "shopifyPath": "/products/pestos",
+      "price": "",
+      "badge": ""
+    }
+  ]
+}

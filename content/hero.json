@@ -1,0 +1,31 @@
+{
+  "badge": "Kaputei Farm Products",
+  "headline": "Sauces, preserves, honey, teas, and pantry products.",
+  "subheadline": "Browse the Kaputei product range and contact the team for current prices, availability, and ordering details.",
+  "primaryCtaLabel": "Get Email Updates",
+  "secondaryCtaLabel": "Shop All Products",
+  "secondaryCtaHref": "/collections/all",
+  "images": [
+    {
+      "src": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600",
+      "alt": "Kaputei Barbecue Sauce"
+    },
+    {
+      "src": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+      "alt": "Kaputei Honey"
+    },
+    {
+      "src": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=600",
+      "alt": "Kaputei Chutney"
+    },
+    {
+      "src": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600",
+      "alt": "Kaputei Choma Sauce"
+    }
+  ],
+  "stats": [
+    { "value": "Online", "label": "Shopify store" },
+    { "value": "WhatsApp", "label": "Ordering" },
+    { "value": "Email", "label": "Updates" }
+  ]
+}

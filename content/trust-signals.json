@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "title": "Product Range",
+      "description": "Sauces, chutneys, pickles, jams, honey, teas, and pantry products in one place.",
+      "icon": "globe"
+    },
+    {
+      "title": "Shop Online",
+      "description": "Browse products and check current details through the Kaputei Shopify store.",
+      "icon": "truck"
+    },
+    {
+      "title": "Brand Story",
+      "description": "Kaputei shares the story of a mother-daughter legacy and mental health awareness.",
+      "icon": "heart"
+    },
+    {
+      "title": "Contact Options",
+      "description": "Ask the team about current prices, availability, and ordering through WhatsApp.",
+      "icon": "shield"
+    }
+  ]
+}

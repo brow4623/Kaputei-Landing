@@ -1,0 +1,136 @@
+{
+  "items": [
+    {
+      "id": "choma",
+      "label": "Choma",
+      "description": "Sauces commonly used with grilled meals and snacks.",
+      "shopifyCollectionPath": "/collections/sauces",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in your Choma sauces. Please share price, availability, and how to order.",
+      "products": [
+        {
+          "name": "Choma Sauce",
+          "useCase": "For grilled meat, dips, and marinades",
+          "image": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600",
+          "shopifyPath": "/products/choma-sauce"
+        },
+        {
+          "name": "Chilli Sauce",
+          "useCase": "For drizzling, dipping, or marinating",
+          "image": "https://kaputeishop.com/cdn/shop/files/Chilli_Sauce_250g_Front_View.jpg?width=600",
+          "shopifyPath": "/products/chilli-sauce"
+        },
+        {
+          "name": "Barbecue Sauce",
+          "useCase": "For grilling, dipping, basting, or marinating",
+          "image": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600",
+          "shopifyPath": "/products/barbecue-sauce"
+        }
+      ]
+    },
+    {
+      "id": "sauces",
+      "label": "Sauces",
+      "description": "Sauce options for meals, snacks, cooking, and seasoning.",
+      "shopifyCollectionPath": "/collections/sauces",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in your sauces range. Please share price, availability, and how to order.",
+      "products": [
+        {
+          "name": "Cheese Sauce",
+          "useCase": "For nachos, fries, burgers, and pasta",
+          "image": "https://kaputeishop.com/cdn/shop/files/CheeseSauce375g.jpg?width=600",
+          "shopifyPath": "/products/cheese-sauce"
+        },
+        {
+          "name": "Chilli Sauce",
+          "useCase": "For drizzling, dipping, or marinating",
+          "image": "https://kaputeishop.com/cdn/shop/files/Chilli_Sauce_250g_Front_View.jpg?width=600",
+          "shopifyPath": "/products/chilli-sauce"
+        },
+        {
+          "name": "Worcestershire Sauce",
+          "useCase": "For cooking, seasoning, and marinades",
+          "image": "https://kaputeishop.com/cdn/shop/files/WorcestershireSauce250g.jpg?width=600",
+          "shopifyPath": "/products/worcestershire-sauce"
+        }
+      ]
+    },
+    {
+      "id": "jams",
+      "label": "Jams & Honey",
+      "description": "Sweet pantry products for breakfast, baking, and hot drinks.",
+      "shopifyCollectionPath": "/collections/pantry",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in your jams and preserves. Please share price, availability, and how to order.",
+      "products": [
+        {
+          "name": "Strawberry Jam",
+          "useCase": "For bread, pancakes, yoghurt, or baking",
+          "image": "https://kaputeishop.com/cdn/shop/files/StrawberryJam400g.jpg?width=600",
+          "shopifyPath": "/products/jams"
+        },
+        {
+          "name": "Honey",
+          "useCase": "For tea, breakfast, and everyday pantry use",
+          "image": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+          "shopifyPath": "/products/honey"
+        }
+      ]
+    },
+    {
+      "id": "pickles",
+      "label": "Pickles & Chutneys",
+      "description": "Pickles and chutneys for sides, snacks, and meal pairings.",
+      "shopifyCollectionPath": "/collections/condiments",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in your pickles and chutneys. Please share price, availability, and how to order.",
+      "products": [
+        {
+          "name": "Passion Fruit Chutney",
+          "useCase": "For grilled meats, samosas, or cheese platters",
+          "image": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=600",
+          "shopifyPath": "/products/chutney"
+        },
+        {
+          "name": "Pickles",
+          "useCase": "Pickled options in multiple sizes",
+          "image": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=600",
+          "shopifyPath": "/products/pickles"
+        }
+      ]
+    },
+    {
+      "id": "honey",
+      "label": "Honey",
+      "description": "Honey options listed on the Kaputei Shopify store.",
+      "shopifyCollectionPath": "/collections/honey-teas",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in your honey. Please share price, availability, and how to order.",
+      "products": [
+        {
+          "name": "Honey",
+          "useCase": "Available in multiple options and sizes",
+          "image": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+          "shopifyPath": "/products/honey"
+        }
+      ]
+    },
+    {
+      "id": "catering",
+      "label": "Catering",
+      "description": "Contact the team to ask about larger quantities for businesses or events.",
+      "shopifyCollectionPath": "/collections/all",
+      "whatsappMessage": "Hi *Kaputei Farm Products*! I'm interested in bulk or catering orders. Please share more details.",
+      "products": [
+        {
+          "name": "Barbecue Sauce",
+          "useCase": "Available in multiple listed sizes",
+          "image": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600",
+          "shopifyPath": "/products/barbecue-sauce"
+        },
+        {
+          "name": "Choma Sauce",
+          "useCase": "Available in multiple listed sizes",
+          "image": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600",
+          "shopifyPath": "/products/choma-sauce"
+        }
+      ]
+    }
+  ]
+}

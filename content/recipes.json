@@ -1,0 +1,53 @@
+{
+  "filters": ["All", "Breakfast", "Choma", "Quick Meals", "Snacks"],
+  "items": [
+    {
+      "title": "Choma Sauce with Grilled Meat",
+      "description": "Use Choma Sauce with grilled meat, dips, or marinades.",
+      "image": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600",
+      "relatedProduct": "Choma Sauce",
+      "shopifyPath": "/products/choma-sauce",
+      "filter": "Choma"
+    },
+    {
+      "title": "Cheese Sauce Loaded Fries",
+      "description": "Use Cheese Sauce with fries, nachos, burgers, or pasta.",
+      "image": "https://kaputeishop.com/cdn/shop/files/CheeseSauce375g.jpg?width=600",
+      "relatedProduct": "Cheese Sauce",
+      "shopifyPath": "/products/cheese-sauce",
+      "filter": "Snacks"
+    },
+    {
+      "title": "Jam on Toast & Mandazi",
+      "description": "Use Strawberry Jam with toast, mandazi, pancakes, or baking.",
+      "image": "https://kaputeishop.com/cdn/shop/files/StrawberryJam400g.jpg?width=600",
+      "relatedProduct": "Strawberry Jam",
+      "shopifyPath": "/products/jams",
+      "filter": "Breakfast"
+    },
+    {
+      "title": "Quick Pasta Night",
+      "description": "Use Basil Pesto with pasta, sandwiches, grilled meals, or pizza.",
+      "image": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=600",
+      "relatedProduct": "Basil Pesto",
+      "shopifyPath": "/products/pestos",
+      "filter": "Quick Meals"
+    },
+    {
+      "title": "Burger with Pickles",
+      "description": "Use pickles with burgers, sandwiches, or snack platters.",
+      "image": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=600",
+      "relatedProduct": "Pickles",
+      "shopifyPath": "/products/pickles",
+      "filter": "Snacks"
+    },
+    {
+      "title": "Honey Tea Morning Ritual",
+      "description": "Use honey with tea, breakfast, or everyday pantry recipes.",
+      "image": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+      "relatedProduct": "Honey",
+      "shopifyPath": "/products/honey",
+      "filter": "Breakfast"
+    }
+  ]
+}

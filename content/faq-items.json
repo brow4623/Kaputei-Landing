@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "question": "Where can I buy Kaputei products?",
+      "answer": "You can shop online at kaputeishop.com or contact the team through WhatsApp for ordering details."
+    },
+    {
+      "question": "How do I confirm delivery and availability?",
+      "answer": "Use the Shopify store or WhatsApp to confirm current product availability, delivery options, and checkout details."
+    },
+    {
+      "question": "How do I get product updates?",
+      "answer": "Join the Kaputei email list on this page to receive product updates and recipes."
+    },
+    {
+      "question": "Are there products for hotels and catering?",
+      "answer": "Contact Kaputei on WhatsApp to ask about business, event, or larger-quantity orders."
+    },
+    {
+      "question": "How do I contact Kaputei?",
+      "answer": "You can reach us on WhatsApp at +254 710 752 751, email info@kaputeifarmproducts.com, or through our Instagram page @kaputeifarmproducts."
+    },
+    {
+      "question": "How do I unsubscribe from emails?",
+      "answer": "Every marketing email should include an unsubscribe link at the bottom."
+    },
+    {
+      "question": "Can I order through WhatsApp?",
+      "answer": "Yes! Tap any WhatsApp button on this page to start a conversation with our team. We will help you place your order and arrange delivery."
+    },
+    {
+      "question": "Can I buy directly from the Shopify store?",
+      "answer": "Yes. Visit kaputeishop.com to browse our full catalogue, add items to your cart, and check out securely with M-Pesa, Visa, or Mastercard."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "general": "Hi *Kaputei Farm Products*! I'd like to ask about current products, availability, and where I can buy.",
+  "productTemplate": "Hi *Kaputei Farm Products*! I'm interested in {{product}}. Please share price, availability, and how to order.",
+  "bulk": "Hi *Kaputei Farm Products*! I'm interested in bulk or catering orders. Please share more details.",
+  "flavorClub": "Hi *Kaputei Farm Products*! I joined the email list and would like to know about current products."
+}
