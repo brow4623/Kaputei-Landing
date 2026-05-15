@@ -110,59 +110,44 @@ function Hero() {
 
           <div className="lp-hero-collage">
             <div
-              className="lp-collage-1"
+              className="lp-hero-photo"
               style={{
                 position: "absolute",
-                borderRadius: 14,
+                inset: 0,
+                borderRadius: 18,
                 overflow: "hidden",
                 background: p.surface,
-                boxShadow: "0 8px 28px rgba(0,0,0,0.08)",
+                boxShadow: "0 12px 36px rgba(0,0,0,0.12)",
               }}
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={h.images[0].src}
-                alt={h.images[0].alt}
-                style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                src="/lifestyle/hero-home.jpg"
+                alt="A Nairobi home moment with Kaputei BBQ sauce and fries"
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "cover",
+                  objectPosition: "65% center",
+                  display: "block",
+                }}
               />
               <div
                 style={{
                   position: "absolute",
-                  left: 12,
-                  bottom: 12,
-                  background: p.bg,
-                  padding: "6px 10px",
+                  left: 14,
+                  top: 14,
+                  background: "rgba(255,255,255,0.92)",
+                  color: p.ink,
+                  padding: "6px 11px",
                   borderRadius: 999,
                   fontFamily: FONT.mono,
-                  fontSize: 10,
-                  color: p.ink,
-                  letterSpacing: "0.04em",
+                  fontSize: 10.5,
+                  letterSpacing: "0.08em",
                 }}
               >
-                {h.images[0].tag}
+                BBQ SAUCE · NAIROBI
               </div>
-            </div>
-            <div
-              className="lp-collage-2"
-              style={{ position: "absolute", borderRadius: 14, overflow: "hidden", boxShadow: "0 8px 28px rgba(0,0,0,0.08)" }}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={h.images[1].src}
-                alt={h.images[1].alt}
-                style={{ width: "100%", height: "100%", objectFit: "cover" }}
-              />
-            </div>
-            <div
-              className="lp-collage-3"
-              style={{ position: "absolute", borderRadius: 14, overflow: "hidden", boxShadow: "0 8px 28px rgba(0,0,0,0.08)" }}
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={h.images[2].src}
-                alt={h.images[2].alt}
-                style={{ width: "100%", height: "100%", objectFit: "cover" }}
-              />
             </div>
             <div
               className="lp-collage-chip"
