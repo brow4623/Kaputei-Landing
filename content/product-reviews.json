@@ -1,0 +1,246 @@
+{
+  "items": [
+    {
+      "id": "rev-001",
+      "product": "Choma Sauce",
+      "name": "Grace Muthoni",
+      "location": "Nairobi",
+      "rating": 5,
+      "title": "Game changer for our weekend braais",
+      "text": "The Choma Sauce has completely replaced every store-bought option in our kitchen. Smoky, balanced, and just enough kick. My husband marinates the goat ribs the night before and the flavour goes right through.",
+      "date": "2026-04-22",
+      "verified": true
+    },
+    {
+      "id": "rev-002",
+      "product": "Choma Sauce",
+      "name": "Jonathan W.",
+      "location": "Karen",
+      "rating": 5,
+      "title": "Best with grilled chicken",
+      "text": "We brush this on chicken thighs in the last five minutes of grilling and it caramelises beautifully. Will keep buying.",
+      "date": "2026-03-30",
+      "verified": true
+    },
+    {
+      "id": "rev-003",
+      "product": "Choma Sauce",
+      "name": "Sarah K.",
+      "location": "Westlands",
+      "rating": 4,
+      "title": "Great flavour, slightly thick",
+      "text": "Love the taste — deep and smoky. I thinned it with a little vinegar for basting because it was a touch thick straight from the bottle. Will buy again.",
+      "date": "2026-02-14",
+      "verified": true
+    },
+    {
+      "id": "rev-004",
+      "product": "Barbecue Sauce",
+      "name": "Mwangi Njoroge",
+      "location": "Thika",
+      "rating": 5,
+      "title": "Tastes like a proper backyard sauce",
+      "text": "Not too sweet, not too sharp. Goes on everything — burgers, sausages, even baked beans. Finished the bottle in under two weeks.",
+      "date": "2026-04-09",
+      "verified": true
+    },
+    {
+      "id": "rev-005",
+      "product": "Barbecue Sauce",
+      "name": "Linda Achieng",
+      "location": "Kisumu",
+      "rating": 4,
+      "title": "Solid everyday BBQ",
+      "text": "Good consistency, pours well, and the flavour holds up under heat. My kids prefer it over the imported brand we used to buy.",
+      "date": "2026-03-12",
+      "verified": false
+    },
+    {
+      "id": "rev-006",
+      "product": "Cheese Sauce",
+      "name": "Brian Otieno",
+      "location": "Nairobi",
+      "rating": 5,
+      "title": "Nacho night is sorted",
+      "text": "Microwave for 30 seconds and you have proper cheesy nachos. No clumps, no weird separation. Also great on baked potatoes.",
+      "date": "2026-05-02",
+      "verified": true
+    },
+    {
+      "id": "rev-007",
+      "product": "Cheese Sauce",
+      "name": "Faith N.",
+      "location": "Kileleshwa",
+      "rating": 5,
+      "title": "Kids ask for it daily",
+      "text": "We pour it over broccoli and suddenly the kids eat their vegetables. The 375g size lasts us about a week.",
+      "date": "2026-04-18",
+      "verified": true
+    },
+    {
+      "id": "rev-008",
+      "product": "Cheese Sauce",
+      "name": "Daniel M.",
+      "location": "Mombasa",
+      "rating": 3,
+      "title": "Tasty but rich",
+      "text": "Flavour is on point but it's quite rich — a little goes a long way. Wish there was a lighter version.",
+      "date": "2026-01-28",
+      "verified": true
+    },
+    {
+      "id": "rev-009",
+      "product": "Chilli Sauce",
+      "name": "Amina Hassan",
+      "location": "Mombasa",
+      "rating": 4,
+      "title": "Just the right heat",
+      "text": "Hot enough to notice without overpowering the food. Great drizzled on chapati with eggs in the morning.",
+      "date": "2026-04-25",
+      "verified": true
+    },
+    {
+      "id": "rev-010",
+      "product": "Chilli Sauce",
+      "name": "Kevin O.",
+      "location": "Eldoret",
+      "rating": 5,
+      "title": "My new staple",
+      "text": "I keep one bottle at home and one at the office. Goes on rice, nyama choma, sandwiches — anything. Bright fresh chilli flavour, not just heat.",
+      "date": "2026-03-21",
+      "verified": true
+    },
+    {
+      "id": "rev-011",
+      "product": "Chilli Sauce",
+      "name": "Esther W.",
+      "location": "Nakuru",
+      "rating": 5,
+      "title": "Better than the imported ones",
+      "text": "Tried it on a whim and have not gone back to the imported brand. Cleaner taste, no synthetic aftertaste.",
+      "date": "2026-02-08",
+      "verified": false
+    },
+    {
+      "id": "rev-012",
+      "product": "Passion Fruit Chutney",
+      "name": "Rebecca A.",
+      "location": "Nairobi",
+      "rating": 5,
+      "title": "Cheese platter hero",
+      "text": "Served this with a soft cheese at a dinner party and three people asked where I bought it. Beautiful tang from the passion fruit.",
+      "date": "2026-04-30",
+      "verified": true
+    },
+    {
+      "id": "rev-013",
+      "product": "Passion Fruit Chutney",
+      "name": "Tom K.",
+      "location": "Lavington",
+      "rating": 4,
+      "title": "Unique and very good",
+      "text": "Pairs surprisingly well with grilled pork. The passion fruit cuts through the fat. Slightly sweeter than I'd prefer but excellent overall.",
+      "date": "2026-03-04",
+      "verified": true
+    },
+    {
+      "id": "rev-014",
+      "product": "Strawberry Jam",
+      "name": "Mary W.",
+      "location": "Limuru",
+      "rating": 5,
+      "title": "Real fruit, real taste",
+      "text": "You can actually see and taste the strawberries. Not the syrupy stuff you get on supermarket shelves. My kids spread it on everything.",
+      "date": "2026-05-06",
+      "verified": true
+    },
+    {
+      "id": "rev-015",
+      "product": "Strawberry Jam",
+      "name": "Anthony G.",
+      "location": "Nyeri",
+      "rating": 5,
+      "title": "Bakery quality at home",
+      "text": "Folded it into my Sunday scones and the result was bakery-level. The 400g jar disappears fast at our house.",
+      "date": "2026-04-11",
+      "verified": true
+    },
+    {
+      "id": "rev-016",
+      "product": "Strawberry Jam",
+      "name": "Pauline M.",
+      "location": "Nairobi",
+      "rating": 4,
+      "title": "Lovely but a touch sweet",
+      "text": "Flavour is gorgeous and the texture is right. I'd buy a lower-sugar version in a heartbeat if it existed.",
+      "date": "2026-02-19",
+      "verified": true
+    },
+    {
+      "id": "rev-017",
+      "product": "Honey",
+      "name": "James M.",
+      "location": "Naivasha",
+      "rating": 5,
+      "title": "Genuinely great honey",
+      "text": "Thick, golden, and properly floral. The squeeze bottle is so much easier than the jars I used to deal with. We go through one a month.",
+      "date": "2026-05-01",
+      "verified": true
+    },
+    {
+      "id": "rev-018",
+      "product": "Honey",
+      "name": "Catherine L.",
+      "location": "Karen",
+      "rating": 5,
+      "title": "My go-to for tea",
+      "text": "Dissolves easily in warm tea and doesn't taste processed. Has a slight wildflower note that I really enjoy.",
+      "date": "2026-04-07",
+      "verified": true
+    },
+    {
+      "id": "rev-019",
+      "product": "Honey",
+      "name": "Peter O.",
+      "location": "Kisumu",
+      "rating": 4,
+      "title": "Good quality, fair price",
+      "text": "Quality is consistent across the three bottles I've bought. Would love to see a larger size for bulk buyers.",
+      "date": "2026-03-15",
+      "verified": false
+    },
+    {
+      "id": "rev-020",
+      "product": "Basil Pesto",
+      "name": "Olivia D.",
+      "location": "Westlands",
+      "rating": 5,
+      "title": "Fresh and herby",
+      "text": "Bright basil flavour — you can tell it's not been sitting on a shelf for a year. Tossed it through hot pasta with a splash of pasta water and it was perfect.",
+      "date": "2026-04-28",
+      "verified": true
+    },
+    {
+      "id": "rev-021",
+      "product": "Basil Pesto",
+      "name": "Mark R.",
+      "location": "Runda",
+      "rating": 4,
+      "title": "Excellent on grilled chicken",
+      "text": "Used it as a marinade for chicken breast — incredible result. Slightly oilier than I expected but easy to stir before serving.",
+      "date": "2026-03-25",
+      "verified": true
+    },
+    {
+      "id": "rev-022",
+      "product": "Basil Pesto",
+      "name": "Janet K.",
+      "location": "Nairobi",
+      "rating": 5,
+      "title": "Restaurant quality",
+      "text": "I run a small lunch service and customers consistently ask about the pesto. The 190g size is convenient and stores well.",
+      "date": "2026-02-02",
+      "verified": true
+    }
+  ]
+}

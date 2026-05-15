@@ -8,6 +8,22 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: projectRoot,
   },
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "a.storyblok.com",
+      },
+      {
+        protocol: "https",
+        hostname: "a2.storyblok.com",
+      },
+      {
+        protocol: "https",
+        hostname: "kaputeishop.com",
+      },
+    ],
+  },
 };
 
 export default nextConfig;

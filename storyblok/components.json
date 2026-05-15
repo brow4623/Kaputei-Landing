@@ -1,0 +1,334 @@
+{
+  "_comment": "Component schemas for the Kaputei site. Used by scripts/seed-storyblok.ts to create matching components in a fresh Storyblok space. Field types match what `storyblok-types.ts` and the React components expect. Adjust labels/help text freely; renaming `name` requires a matching change in the React types.",
+  "components": [
+    {
+      "name": "page",
+      "display_name": "Page",
+      "is_root": true,
+      "is_nestable": false,
+      "schema": {
+        "body": {
+          "type": "bloks",
+          "pos": 0,
+          "restrict_components": true,
+          "component_whitelist": [
+            "hero",
+            "trust_signals",
+            "flavor_club",
+            "flavor_categories",
+            "featured_products",
+            "brand_story",
+            "recipes",
+            "instagram_feed",
+            "faq",
+            "testimonials"
+          ]
+        }
+      }
+    },
+    {
+      "name": "site_config",
+      "display_name": "Site Config",
+      "is_root": true,
+      "is_nestable": false,
+      "schema": {
+        "site_name": { "type": "text", "pos": 0, "required": true },
+        "tagline": { "type": "text", "pos": 1 },
+        "shopify_domain": { "type": "text", "pos": 2, "description": "Full URL incl. https://" },
+        "whatsapp_phone": { "type": "text", "pos": 3, "description": "Digits only, country code first, no +" },
+        "email": { "type": "text", "pos": 4 },
+        "phone": { "type": "text", "pos": 5, "description": "Display format with spaces" },
+        "logo": { "type": "asset", "pos": 6, "filetypes": ["images"] },
+        "privacy_policy_url": { "type": "text", "pos": 7 },
+        "promotion_terms_url": { "type": "text", "pos": 8 },
+        "instagram_handle": { "type": "text", "pos": 9 },
+        "tiktok_handle": { "type": "text", "pos": 10 },
+        "facebook_url": { "type": "text", "pos": 11 },
+        "instagram_url": { "type": "text", "pos": 12 },
+        "tiktok_url": { "type": "text", "pos": 13 },
+        "youtube_url": { "type": "text", "pos": 14 },
+        "x_url": { "type": "text", "pos": 15 },
+
+        "tab_seo": { "type": "tab", "pos": 16, "display_name": "SEO", "keys": ["seo_title", "seo_description", "seo_canonical", "seo_og_image"] },
+        "seo_title": { "type": "text", "pos": 17 },
+        "seo_description": { "type": "textarea", "pos": 18 },
+        "seo_canonical": { "type": "text", "pos": 19 },
+        "seo_og_image": { "type": "asset", "pos": 20, "filetypes": ["images"] },
+
+        "tab_banner": { "type": "tab", "pos": 21, "display_name": "Announcement Banner", "keys": ["promo_banner_text", "promo_banner_visible"] },
+        "promo_banner_text": { "type": "text", "pos": 22 },
+        "promo_banner_visible": { "type": "boolean", "pos": 23 },
+
+        "tab_whatsapp": { "type": "tab", "pos": 24, "display_name": "WhatsApp Messages", "keys": ["whatsapp_general", "whatsapp_product_template", "whatsapp_bulk", "whatsapp_flavor_club"] },
+        "whatsapp_general": { "type": "textarea", "pos": 25 },
+        "whatsapp_product_template": { "type": "textarea", "pos": 26, "description": "Use {{product}} as the placeholder" },
+        "whatsapp_bulk": { "type": "textarea", "pos": 27 },
+        "whatsapp_flavor_club": { "type": "textarea", "pos": 28 },
+
+        "tab_nav": { "type": "tab", "pos": 29, "display_name": "Navigation", "keys": ["nav_anchors"] },
+        "nav_anchors": { "type": "bloks", "pos": 30, "restrict_components": true, "component_whitelist": ["nav_anchor"] },
+
+        "tab_sticky": { "type": "tab", "pos": 31, "display_name": "Sticky Mobile CTA", "keys": ["sticky_cta_offers_label", "sticky_cta_offers_anchor", "sticky_cta_shop_label", "sticky_cta_shop_href", "sticky_cta_whatsapp_label"] },
+        "sticky_cta_offers_label": { "type": "text", "pos": 32 },
+        "sticky_cta_offers_anchor": { "type": "text", "pos": 33 },
+        "sticky_cta_shop_label": { "type": "text", "pos": 34 },
+        "sticky_cta_shop_href": { "type": "text", "pos": 35 },
+        "sticky_cta_whatsapp_label": { "type": "text", "pos": 36 }
+      }
+    },
+    {
+      "name": "nav_anchor",
+      "display_name": "Nav Link",
+      "is_nestable": true,
+      "schema": {
+        "label": { "type": "text", "pos": 0, "required": true },
+        "href": { "type": "text", "pos": 1, "required": true }
+      }
+    },
+    {
+      "name": "hero",
+      "display_name": "Hero",
+      "is_nestable": true,
+      "schema": {
+        "badge": { "type": "text", "pos": 0 },
+        "headline": { "type": "textarea", "pos": 1, "required": true },
+        "subheadline": { "type": "textarea", "pos": 2 },
+        "primary_cta_label": { "type": "text", "pos": 3 },
+        "primary_cta_anchor": { "type": "text", "pos": 4, "description": "Anchor link, e.g. #flavor-club" },
+        "secondary_cta_label": { "type": "text", "pos": 5 },
+        "secondary_cta_href": { "type": "text", "pos": 6, "description": "Shopify path, e.g. /collections/all" },
+        "images": { "type": "bloks", "pos": 7, "restrict_components": true, "component_whitelist": ["hero_image"] },
+        "stats": { "type": "bloks", "pos": 8, "restrict_components": true, "component_whitelist": ["hero_stat"] }
+      }
+    },
+    {
+      "name": "hero_image",
+      "display_name": "Hero Image",
+      "is_nestable": true,
+      "schema": {
+        "image": { "type": "asset", "pos": 0, "filetypes": ["images"], "required": true }
+      }
+    },
+    {
+      "name": "hero_stat",
+      "display_name": "Hero Stat",
+      "is_nestable": true,
+      "schema": {
+        "value": { "type": "text", "pos": 0 },
+        "label": { "type": "text", "pos": 1 }
+      }
+    },
+    {
+      "name": "trust_signals",
+      "display_name": "Trust Signals",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "items": { "type": "bloks", "pos": 1, "restrict_components": true, "component_whitelist": ["trust_item"] }
+      }
+    },
+    {
+      "name": "trust_item",
+      "display_name": "Trust Item",
+      "is_nestable": true,
+      "schema": {
+        "title": { "type": "text", "pos": 0, "required": true },
+        "description": { "type": "textarea", "pos": 1 },
+        "icon": {
+          "type": "option",
+          "pos": 2,
+          "use_uuid": false,
+          "options": [
+            { "name": "Shield", "value": "shield" },
+            { "name": "Globe", "value": "globe" },
+            { "name": "Heart", "value": "heart" },
+            { "name": "Truck", "value": "truck" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "flavor_club",
+      "display_name": "Flavor Club Signup",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "description": { "type": "textarea", "pos": 1 },
+        "consent_text": { "type": "textarea", "pos": 2 },
+        "consent_version": { "type": "text", "pos": 3, "description": "Bump when consent text changes" },
+        "success_message": { "type": "textarea", "pos": 4 },
+        "category_options": { "type": "bloks", "pos": 5, "restrict_components": true, "component_whitelist": ["flavor_club_option"] }
+      }
+    },
+    {
+      "name": "flavor_club_option",
+      "display_name": "Category Option",
+      "is_nestable": true,
+      "schema": { "label": { "type": "text", "pos": 0 } }
+    },
+    {
+      "name": "flavor_categories",
+      "display_name": "Find Your Flavor Tabs",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "subheading": { "type": "text", "pos": 1 },
+        "items": { "type": "bloks", "pos": 2, "restrict_components": true, "component_whitelist": ["flavor_category"] }
+      }
+    },
+    {
+      "name": "flavor_category",
+      "display_name": "Flavor Tab",
+      "is_nestable": true,
+      "schema": {
+        "id": { "type": "text", "pos": 0, "required": true, "description": "Unique slug, no spaces (e.g. choma, sauces)" },
+        "label": { "type": "text", "pos": 1, "required": true },
+        "description": { "type": "textarea", "pos": 2 },
+        "shopify_collection_path": { "type": "text", "pos": 3 },
+        "whatsapp_message": { "type": "textarea", "pos": 4 },
+        "products": { "type": "bloks", "pos": 5, "restrict_components": true, "component_whitelist": ["flavor_product"] }
+      }
+    },
+    {
+      "name": "flavor_product",
+      "display_name": "Tab Product",
+      "is_nestable": true,
+      "schema": {
+        "name": { "type": "text", "pos": 0, "required": true },
+        "use_case": { "type": "text", "pos": 1 },
+        "image": { "type": "asset", "pos": 2, "filetypes": ["images"] },
+        "shopify_path": { "type": "text", "pos": 3, "description": "e.g. /products/choma-sauce" }
+      }
+    },
+    {
+      "name": "featured_products",
+      "display_name": "Featured Products",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "subheading": { "type": "text", "pos": 1 },
+        "view_all_label": { "type": "text", "pos": 2 },
+        "items": { "type": "bloks", "pos": 3, "restrict_components": true, "component_whitelist": ["featured_product"] }
+      }
+    },
+    {
+      "name": "featured_product",
+      "display_name": "Featured Product",
+      "is_nestable": true,
+      "schema": {
+        "name": { "type": "text", "pos": 0, "required": true },
+        "use_case": { "type": "text", "pos": 1 },
+        "image": { "type": "asset", "pos": 2, "filetypes": ["images"] },
+        "shopify_path": { "type": "text", "pos": 3 },
+        "price": { "type": "text", "pos": 4, "description": "Leave blank unless verified" },
+        "badge": { "type": "text", "pos": 5, "description": "e.g. Best Seller — leave blank if none" }
+      }
+    },
+    {
+      "name": "brand_story",
+      "display_name": "Brand Story",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "textarea", "pos": 0 },
+        "paragraphs": { "type": "bloks", "pos": 1, "restrict_components": true, "component_whitelist": ["paragraph"] },
+        "cta_label": { "type": "text", "pos": 2 },
+        "cta_href": { "type": "text", "pos": 3 }
+      }
+    },
+    {
+      "name": "paragraph",
+      "display_name": "Paragraph",
+      "is_nestable": true,
+      "schema": { "text": { "type": "textarea", "pos": 0 } }
+    },
+    {
+      "name": "recipes",
+      "display_name": "Recipes",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "subheading": { "type": "text", "pos": 1 },
+        "filters": { "type": "bloks", "pos": 2, "restrict_components": true, "component_whitelist": ["recipe_filter"] },
+        "items": { "type": "bloks", "pos": 3, "restrict_components": true, "component_whitelist": ["recipe"] }
+      }
+    },
+    {
+      "name": "recipe_filter",
+      "display_name": "Recipe Filter",
+      "is_nestable": true,
+      "schema": { "name": { "type": "text", "pos": 0 } }
+    },
+    {
+      "name": "recipe",
+      "display_name": "Recipe",
+      "is_nestable": true,
+      "schema": {
+        "title": { "type": "text", "pos": 0, "required": true },
+        "description": { "type": "textarea", "pos": 1 },
+        "image": { "type": "asset", "pos": 2, "filetypes": ["images"] },
+        "related_product": { "type": "text", "pos": 3 },
+        "shopify_path": { "type": "text", "pos": 4 },
+        "filter": { "type": "text", "pos": 5, "description": "Must match a filter name above" }
+      }
+    },
+    {
+      "name": "instagram_feed",
+      "display_name": "Instagram Feed",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "fallback_posts": { "type": "bloks", "pos": 1, "restrict_components": true, "component_whitelist": ["instagram_post"] }
+      }
+    },
+    {
+      "name": "instagram_post",
+      "display_name": "IG Fallback Post",
+      "is_nestable": true,
+      "schema": {
+        "image": { "type": "asset", "pos": 0, "filetypes": ["images"] },
+        "permalink": { "type": "text", "pos": 1 },
+        "caption": { "type": "textarea", "pos": 2 }
+      }
+    },
+    {
+      "name": "faq",
+      "display_name": "FAQ",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "items": { "type": "bloks", "pos": 1, "restrict_components": true, "component_whitelist": ["faq_item"] }
+      }
+    },
+    {
+      "name": "faq_item",
+      "display_name": "FAQ Item",
+      "is_nestable": true,
+      "schema": {
+        "question": { "type": "text", "pos": 0, "required": true },
+        "answer": { "type": "textarea", "pos": 1 }
+      }
+    },
+    {
+      "name": "testimonials",
+      "display_name": "Testimonials",
+      "is_nestable": true,
+      "schema": {
+        "heading": { "type": "text", "pos": 0 },
+        "subheading": { "type": "text", "pos": 1 },
+        "items": { "type": "bloks", "pos": 2, "restrict_components": true, "component_whitelist": ["testimonial"] }
+      }
+    },
+    {
+      "name": "testimonial",
+      "display_name": "Testimonial",
+      "is_nestable": true,
+      "schema": {
+        "name": { "type": "text", "pos": 0, "required": true },
+        "location": { "type": "text", "pos": 1 },
+        "text": { "type": "textarea", "pos": 2 },
+        "rating": { "type": "number", "pos": 3, "default_value": 5 },
+        "product": { "type": "text", "pos": 4 }
+      }
+    }
+  ]
+}

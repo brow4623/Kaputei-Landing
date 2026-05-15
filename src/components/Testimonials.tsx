@@ -1,24 +1,26 @@
-import { testimonials } from "@/lib/content";
+import { storyblokEditable } from "@storyblok/react/rsc";
+import type { TestimonialsBlok } from "@/lib/storyblok-types";
 
-export default function Testimonials() {
-  if (testimonials.length === 0) return null;
+export default function Testimonials({ blok }: { blok: TestimonialsBlok }) {
+  if (!blok.items || blok.items.length === 0) return null;
 
   return (
-    <section className="py-14 sm:py-20 bg-white">
+    <section {...storyblokEditable(blok)} className="py-14 sm:py-20 bg-white">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
           <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
-            Customer Notes
+            {blok.heading || "Customer Notes"}
           </h2>
-          <p className="text-foreground/60 text-base">
-            Shared Kaputei customer feedback
-          </p>
+          {blok.subheading && (
+            <p className="text-foreground/60 text-base">{blok.subheading}</p>
+          )}
         </div>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          {testimonials.map((t, i) => (
+          {blok.items.map((t) => (
             <div
-              key={i}
+              {...storyblokEditable(t)}
+              key={t._uid}
               className="bg-background rounded-2xl p-5 sm:p-6 border border-warm-dark/10 hover:shadow-md transition-shadow"
             >
               <div className="flex gap-0.5 mb-3">
@@ -43,9 +45,7 @@ export default function Testimonials() {
                   {t.name.charAt(0)}
                 </div>
                 <div>
-                  <div className="text-sm font-semibold text-foreground">
-                    {t.name}
-                  </div>
+                  <div className="text-sm font-semibold text-foreground">{t.name}</div>
                   <div className="text-xs text-foreground/40">
                     {t.location} — {t.product}
                   </div>

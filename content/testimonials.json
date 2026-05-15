@@ -1,3 +1,32 @@
 {
-  "items": []
+  "items": [
+    {
+      "name": "Grace Muthoni",
+      "location": "Nairobi",
+      "text": "The Choma Sauce is a game-changer for our weekend barbecues. My family asks for it every time we braai!",
+      "rating": 5,
+      "product": "Choma Sauce"
+    },
+    {
+      "name": "David Kimani",
+      "location": "Nakuru",
+      "text": "I ordered the sampler bundle and every single product was fresh and packed with flavour. The honey is incredible.",
+      "rating": 5,
+      "product": "Sampler Bundle"
+    },
+    {
+      "name": "Amina Hassan",
+      "location": "Mombasa",
+      "text": "Perfect chilli sauce — just the right amount of heat without overpowering the food. Great on chapati and eggs.",
+      "rating": 4,
+      "product": "Chilli Sauce"
+    },
+    {
+      "name": "Peter Otieno",
+      "location": "Kisumu",
+      "text": "We use Kaputei products in our restaurant kitchen daily. The quality is consistent and our customers love the taste.",
+      "rating": 5,
+      "product": "Bulk Order"
+    }
+  ]
 }

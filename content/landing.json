@@ -1,0 +1,248 @@
+{
+  "site": {
+    "name": "Kaputei",
+    "tagline": "Farm Products",
+    "shopDomain": "kaputeishop.com",
+    "whatsapp": "+254 710 752 751",
+    "email": "info@kaputeifarmproducts.com",
+    "instagram": "@kaputeifarmproducts",
+    "campaign": "#TasteKenya"
+  },
+
+  "topBar": {
+    "campaign": "#TasteKenya",
+    "tagline": "Bold flavor, made by hand in Kenya",
+    "mobileTagline": "Made in Kenya"
+  },
+
+  "nav": [
+    { "label": "The Range", "href": "#range" },
+    { "label": "Made in Kenya", "href": "#sourcing" },
+    { "label": "Recipes", "href": "#recipes" },
+    { "label": "#TasteKenya", "href": "#campaign" },
+    { "label": "About", "href": "#about" }
+  ],
+
+  "hero": {
+    "eyebrow": "#TasteKenya · est. 2018",
+    "headline": ["Made by hand,", "made in Kenya."],
+    "sub": "Small-batch sauces, condiments, honey, pasta sauces, pickles and dressings — 100% natural, slow-cooked, and sourced from Kenyan farms. The new flavor of the Kenyan kitchen.",
+    "primaryCta": { "label": "See the range", "href": "#range" },
+    "secondaryCta": { "label": "Our story", "href": "#about" },
+    "images": [
+      { "src": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600", "alt": "Kaputei Honey", "tag": "Highland Honey" },
+      { "src": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600", "alt": "Kaputei BBQ Sauce", "tag": "Condiments" },
+      { "src": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=600", "alt": "Kaputei Basil Pesto", "tag": "Pasta sauces" },
+      { "src": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=600", "alt": "Kaputei Pickles", "tag": "Pickles" }
+    ],
+    "miniStats": [
+      { "v": "100%", "l": "Natural" },
+      { "v": "Made", "l": "in Kenya" },
+      { "v": "Small", "l": "batch" },
+      { "v": "Bold", "l": "flavor" }
+    ]
+  },
+
+  "pillars": {
+    "eyebrow": "What makes Kaputei, Kaputei",
+    "heading": "Made the slow way.",
+    "headingItalic": "slow way.",
+    "items": [
+      { "kicker": "01", "title": "Made in Kenya", "body": "Every jar is cooked, filled, and labelled in our small workshop outside Nairobi — not in a faraway factory." },
+      { "kicker": "02", "title": "100% natural", "body": "Real fruit, real honey, real chillies. No artificial flavours, no preservatives nobody can pronounce." },
+      { "kicker": "03", "title": "Slow-cooked, small batch", "body": "We cook in batches of a few dozen jars, not by the thousand. Time is the ingredient most brands skip." },
+      { "kicker": "04", "title": "Bold, real flavor", "body": "Sauces and condiments built for how Kenya actually eats — bold flavor, real ingredients, no shortcuts." }
+    ]
+  },
+
+  "range": {
+    "eyebrow": "The Range",
+    "heading": "Five categories, one Kenyan kitchen.",
+    "headingItalic": "one Kenyan kitchen.",
+    "sub": "Five categories, one Kenyan kitchen — pick one to see what's inside.",
+    "categories": [
+      {
+        "id": "honey",
+        "label": "Honey",
+        "kicker": "Category 01",
+        "blurb": "Single-origin Kenyan honey, slow-extracted and never blended with sugar.",
+        "whats": ["Squeeze honey", "Wildflower honey", "Highland honey"],
+        "feature": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600",
+        "note": "Sourced from highland apiaries"
+      },
+      {
+        "id": "condiments",
+        "label": "Condiments",
+        "kicker": "Category 02",
+        "blurb": "The everyday table set — for grilling, dipping, and everything in between.",
+        "whats": ["Barbecue sauce", "Tomato ketchup", "Mustard", "Mayonnaise", "Choma sauce", "Chilli sauce"],
+        "feature": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600",
+        "note": "Real fruit, real fire"
+      },
+      {
+        "id": "pasta",
+        "label": "Pasta Sauces",
+        "kicker": "Category 03",
+        "blurb": "Weeknight pasta nights, sorted — fresh basil, slow-roasted tomatoes, no shortcuts.",
+        "whats": ["Tomato pasta sauce", "Basil pesto", "Arrabbiata", "Roasted vegetable"],
+        "feature": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=600",
+        "note": "Tomatoes from Naivasha"
+      },
+      {
+        "id": "pickles",
+        "label": "Pickles",
+        "kicker": "Category 04",
+        "blurb": "Crunch, brine, and a little fire — the antidote to anything too rich.",
+        "whats": ["Pickled gherkins", "Chilli pickle", "Mixed vegetable pickle", "Onion relish"],
+        "feature": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=600",
+        "note": "Brined the slow way"
+      },
+      {
+        "id": "dressings",
+        "label": "Salad Dressings",
+        "kicker": "Category 05",
+        "blurb": "Fresh-herb dressings to make a bowl of greens worth eating.",
+        "whats": ["Honey mustard", "Balsamic vinaigrette", "Herb & garlic", "Chilli lime"],
+        "feature": "https://kaputeishop.com/cdn/shop/files/WorcestershireSauce250g.jpg?width=600",
+        "note": "Cold-pressed, never heated"
+      }
+    ]
+  },
+
+  "sourcing": {
+    "eyebrow": "Sourcing",
+    "heading": "From Kenyan farms to your kitchen.",
+    "headingHead": "From Kenyan farms",
+    "headingTail": "to your kitchen.",
+    "sub": "Every ingredient has a postcode. Here's where Kaputei comes from.",
+    "intro": "We don't import flavour. Our honey is harvested from highland apiaries near Mt. Kenya. Our tomatoes come from family farms in Naivasha. Our chillies grow under the same sun your grandmother's did. We name our farmers, because they deserve naming.",
+    "photo": "/lifestyle/sourcing-farmer.png",
+    "photoAlt": "A Kaputei farm partner with a basket of freshly harvested tomatoes",
+    "regions": [
+      { "ingredient": "Honey", "region": "Mt. Kenya highlands", "note": "Wildflower apiaries between Nyeri and Meru" },
+      { "ingredient": "Tomatoes", "region": "Naivasha", "note": "Family farms in the Rift Valley" },
+      { "ingredient": "Chillies & peppers", "region": "Kirinyaga", "note": "Hand-picked African Bird's Eye and habanero" },
+      { "ingredient": "Fresh basil & herbs", "region": "Limuru", "note": "Greenhouse-grown, cut weekly" },
+      { "ingredient": "Passion fruit", "region": "Embu", "note": "Smallholder co-operatives, fair trade" },
+      { "ingredient": "Onions & garlic", "region": "Kajiado", "note": "Open-field grown, sun-cured" }
+    ]
+  },
+
+  "lifestyle": {
+    "eyebrow": "The Kaputei moment",
+    "heading": ["This is what", "tasting Kenya looks like."],
+    "sub": "From bold kitchens in Nairobi to weekend grills upcountry — Kaputei is the new flavor of the Kenyan kitchen.",
+    "photos": [
+      { "src": "/lifestyle/IMG_3974.jpg", "label": "KITCHEN · NAIROBI", "caption": "Mayo, jalapeños, and a quiet Wednesday." },
+      { "src": "/lifestyle/IMG_3982.jpg", "label": "BREAKFAST · KILIMANI", "caption": "Bread, jam, and a real big smile." },
+      { "src": "/lifestyle/IMG_3977.jpg", "label": "FRIENDS · KIAMBU", "caption": "Cool Ranch dressing, no notes." },
+      { "src": "/lifestyle/IMG_3980.jpg", "label": "BURGER NIGHT · WESTLANDS", "caption": "BBQ sauce, a hot pan, friends on the way." },
+      { "src": "/lifestyle/IMG_3978.jpg", "label": "MOVIE NIGHT · NAIROBI", "caption": "Popcorn and pickled jalapeños — yes really." }
+    ]
+  },
+
+  "about": {
+    "eyebrow": "About",
+    "heading": ["A different kind of", "Kenyan food brand."],
+    "paragraphs": [
+      "For decades, the shelf in a Kenyan kitchen has looked the same — a handful of big factory brands that have been around forever, and that's about it. We thought it was time for something else.",
+      "Kaputei is small on purpose. We cook in batches of dozens, not thousands. We taste every batch before it leaves the workshop. We use ingredients we can trace to the farm, the family, the field.",
+      "It's a slower way to make food. We think it's a better one."
+    ],
+    "pullquote": "“Real food deserves more than mass production. It deserves taste, and time.”",
+    "signature": "— The Kaputei team",
+    "cta": { "label": "Read more about us", "href": "#" },
+    "imageLabel": "WORKSHOP · OUTSIDE NAIROBI",
+    "imageCaption": "Where every jar is filled by hand",
+    "stamp": ["Established 2018,", "still small on purpose."]
+  },
+
+  "campaign": {
+    "eyebrow": "The campaign",
+    "hashtag": "#TasteKenya",
+    "heading": "A taste of Kenya, in every jar.",
+    "sub": "We're on a mission to show the world that real flavor can come from a small workshop outside Nairobi. Share your Kaputei moments and tag #TasteKenya.",
+    "stats": [
+      { "v": "100%", "l": "Kenyan ingredients" },
+      { "v": "12+", "l": "Farms we work with" },
+      { "v": "0", "l": "Artificial preservatives" },
+      { "v": "Hand", "l": "Filled & labelled" }
+    ],
+    "lifestyle": [
+      { "src": "/lifestyle/IMG_3981.jpg", "label": "KETCHUP MOMENT · NAIROBI" },
+      { "src": "/lifestyle/IMG_3975.jpg", "label": "JALAPEÑOS ON TOAST" },
+      { "src": "/lifestyle/IMG_3976.jpg", "label": "COOL RANCH DRESSING" }
+    ],
+    "primaryCta": { "label": "Join the campaign", "href": "#" },
+    "secondaryCta": { "label": "See entries on Instagram", "href": "#" }
+  },
+
+  "recipes": {
+    "eyebrow": "Recipes & uses",
+    "heading": "Ways to taste it.",
+    "headingItalic": "taste it.",
+    "sub": "How Kenyans are using Kaputei across the day — breakfast to dinner.",
+    "filters": ["All", "Breakfast", "Choma", "Quick Meals", "Snacks"],
+    "items": [
+      { "title": "Choma sauce on nyama choma", "desc": "Brush, baste, repeat — the smokier the better.", "img": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=600", "product": "Choma Sauce", "filter": "Choma", "time": "30 min" },
+      { "title": "Loaded fries, Kenyan style", "desc": "Crispy fries, hot cheese sauce, a sprinkle of chilli.", "img": "https://kaputeishop.com/cdn/shop/files/CheeseSauce375g.jpg?width=600", "product": "Cheese Sauce", "filter": "Snacks", "time": "15 min" },
+      { "title": "Honey & mandazi mornings", "desc": "Warm mandazi, drizzle of highland honey. Saturday sorted.", "img": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600", "product": "Honey", "filter": "Breakfast", "time": "10 min" },
+      { "title": "Weeknight pesto pasta", "desc": "Pasta, a generous spoon of pesto, lemon, done.", "img": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=600", "product": "Basil Pesto", "filter": "Quick Meals", "time": "20 min" },
+      { "title": "Burger with pickles", "desc": "The crunch that makes the whole thing make sense.", "img": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=600", "product": "Pickles", "filter": "Snacks", "time": "25 min" },
+      { "title": "Honey-lemon morning tea", "desc": "Boiled water, a spoon of honey, ten quiet minutes.", "img": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=600", "product": "Honey", "filter": "Breakfast", "time": "5 min" },
+      { "title": "Passion fruit cheese board", "desc": "Chutney, a sharp cheddar, crackers, conversation.", "img": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=600", "product": "Passion Chutney", "filter": "Snacks", "time": "10 min" },
+      { "title": "BBQ chicken weekend", "desc": "Marinate overnight, grill until charred and sticky.", "img": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=600", "product": "BBQ Sauce", "filter": "Choma", "time": "45 min" }
+    ]
+  },
+
+  "instagram": {
+    "eyebrow": "Instagram",
+    "heading": "@kaputeifarmproducts",
+    "sub": "#TasteKenya — share your Kaputei moments and we'll feature you.",
+    "ctaLabel": "Follow us",
+    "ctaHref": "#",
+    "posts": [
+      { "img": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=400", "caption": "New batch of Choma sauce" },
+      { "img": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=400", "caption": "Honey from the highlands" },
+      { "img": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=400", "caption": "Passion fruit chutney season" },
+      { "img": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=400", "caption": "Weekend grilling, sorted" },
+      { "img": "https://kaputeishop.com/cdn/shop/files/StrawberryJam400g.jpg?width=400", "caption": "Strawberry jam, slow cooked" },
+      { "img": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=400", "caption": "Fresh basil → fresh pesto" }
+    ]
+  },
+
+  "faq": {
+    "eyebrow": "FAQ",
+    "heading": "Questions, answered.",
+    "headingItalic": "answered.",
+    "intro": "For anything we haven't covered — WhatsApp +254 710 752 751. We're a small team, we reply fast.",
+    "items": [
+      { "q": "Where can I find Kaputei products?", "a": "Online at kaputeishop.com and at selected stockists across Nairobi. We're expanding into more cities through 2026 — follow us on Instagram for new stockist drops." },
+      { "q": "What makes Kaputei different from Peptang or Zesta?", "a": "Scale and method. Big factory brands are great at consistency at scale. We're small-batch on purpose — slow-cooked, hand-filled, and made with ingredients we can trace to the farm. Different goal, different jar." },
+      { "q": "Are the products really 100% natural?", "a": "Yes. Real fruit, real herbs, real honey, real chillies. No artificial flavours, no synthetic preservatives. Each jar is dated with a best-before; we'd rather a shorter shelf life than fake additives." },
+      { "q": "Where are the ingredients sourced?", "a": "All ingredients are sourced in Kenya. Honey from highland apiaries near Mt. Kenya, tomatoes from Naivasha, chillies from Kirinyaga, herbs from Limuru. See the sourcing map above for the full picture." },
+      { "q": "Do you supply hotels, restaurants, and shops?", "a": "Yes — we work with hotels, restaurants, and independent grocers across Kenya. Message us on WhatsApp for the wholesale catalogue and pricing." },
+      { "q": "How can I be part of #TasteKenya?", "a": "Tag @kaputeifarmproducts and use #TasteKenya on your post — we re-share the moments we love. It's our way of celebrating the new flavor of Kenya, together." }
+    ]
+  },
+
+  "footer": {
+    "signup": {
+      "heading": "Stories from the workshop.",
+      "headingItalic": "Stories",
+      "sub": "Monthly notes on the range, the farms we work with, and recipes worth trying. No spam.",
+      "placeholder": "your@email.com",
+      "submit": "Subscribe"
+    },
+    "tagline": "Small-batch sauces, honey, condiments, pasta sauces, pickles and dressings — 100% natural, sourced from Kenyan farms, made just outside Nairobi.",
+    "columns": [
+      { "title": "The Range", "links": ["Honey", "Condiments", "Pasta sauces", "Pickles", "Salad dressings"] },
+      { "title": "About", "links": ["Our story", "Made in Kenya", "#TasteKenya", "Press"] },
+      { "title": "Get in touch", "links": ["Stockists", "Wholesale & hotels", "Contact", "FAQ"] }
+    ],
+    "address": "Kaputei Farm Products · Nairobi, Kenya",
+    "legal": "© 2026 Kaputei Farm Products. #TasteKenya · Made in Kenya.",
+    "social": ["Privacy", "Terms", "Instagram", "TikTok"],
+    "wordmark": "#TasteKenya"
+  }
+}

@@ -12,8 +12,23 @@
   --color-warm-dark: #E8D5BE;
   --color-gold: #B8860B;
   --color-gold-light: #DAA520;
+
+  /* Landing palette — "classic" (from kaputei-design) */
+  --color-landing-bg: #FBF7F0;
+  --color-landing-surface: #F2EADE;
+  --color-landing-surface-warm: #E8D5BE;
+  --color-landing-ink: #1F1A14;
+  --color-landing-ink-soft: #5C4F3F;
+  --color-landing-brand: #2A4A18;
+  --color-landing-brand-dark: #1A300E;
+  --color-landing-accent: #C04A2E;
+  --color-landing-accent-soft: #E8B86E;
+  --color-landing-gold: #B8860B;
+  --color-landing-honey: #E8B86E;
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-display: var(--font-instrument-serif);
 }
 
 body {

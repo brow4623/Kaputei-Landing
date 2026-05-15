@@ -36,6 +36,9 @@ yarn-error.log*
 # vercel
 .vercel
 
+# storyblok cli per-run logs (may contain API tokens)
+.storyblok/logs/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

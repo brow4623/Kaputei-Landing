@@ -1,13 +1,17 @@
 "use client";
 
-import { createWhatsAppLink } from "@/lib/whatsapp";
-import { whatsappMessages } from "@/lib/content";
+import { whatsappLink } from "@/lib/site-content";
 import { trackEvent } from "@/lib/analytics";
 
-export default function FloatingWhatsApp() {
+interface Props {
+  whatsappPhone: string;
+  whatsappGeneral: string;
+}
+
+export default function FloatingWhatsApp({ whatsappPhone, whatsappGeneral }: Props) {
   return (
     <a
-      href={createWhatsAppLink(whatsappMessages.general)}
+      href={whatsappLink(whatsappPhone, whatsappGeneral)}
       target="_blank"
       rel="noopener noreferrer"
       onClick={() => trackEvent("whatsapp_clicked", { context: "floating_btn" })}

@@ -1,33 +1,35 @@
 "use client";
 
 import { useState } from "react";
-import { faqItems } from "@/lib/content";
+import { storyblokEditable } from "@storyblok/react";
+import type { FaqBlok } from "@/lib/storyblok-types";
 import { trackEvent } from "@/lib/analytics";
 
-export default function FAQ() {
+export default function FAQ({ blok }: { blok: FaqBlok }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   function toggle(i: number) {
     const next = openIndex === i ? null : i;
     setOpenIndex(next);
     if (next !== null) {
-      trackEvent("faq_opened", { question: faqItems[i].question });
+      trackEvent("faq_opened", { question: blok.items[i].question });
     }
   }
 
   return (
-    <section id="faq" className="py-14 sm:py-20">
+    <section {...storyblokEditable(blok)} id="faq" className="py-14 sm:py-20">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-8">
           <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
-            Frequently Asked Questions
+            {blok.heading || "Frequently Asked Questions"}
           </h2>
         </div>
 
         <div className="space-y-3">
-          {faqItems.map((item, i) => (
+          {blok.items.map((item, i) => (
             <div
-              key={i}
+              {...storyblokEditable(item)}
+              key={item._uid}
               className="border border-warm-dark/15 rounded-2xl overflow-hidden bg-white"
             >
               <button
@@ -46,19 +48,12 @@ export default function FAQ() {
                   stroke="currentColor"
                   viewBox="0 0 24 24"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M19 9l-7 7-7-7"
-                  />
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                 </svg>
               </button>
               {openIndex === i && (
                 <div className="px-5 pb-4 animate-fade-in">
-                  <p className="text-sm text-foreground/60 leading-relaxed">
-                    {item.answer}
-                  </p>
+                  <p className="text-sm text-foreground/60 leading-relaxed">{item.answer}</p>
                 </div>
               )}
             </div>

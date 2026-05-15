@@ -1,4 +1,5 @@
-import { trustSignals } from "@/lib/content";
+import { storyblokEditable } from "@storyblok/react/rsc";
+import type { TrustSignalsBlok } from "@/lib/storyblok-types";
 
 const iconSvgs: Record<string, React.ReactNode> = {
   shield: (
@@ -23,25 +24,23 @@ const iconSvgs: Record<string, React.ReactNode> = {
   ),
 };
 
-export default function WhyKaputei() {
+export default function WhyKaputei({ blok }: { blok: TrustSignalsBlok }) {
   return (
-    <section className="py-14 sm:py-20 bg-warm">
+    <section {...storyblokEditable(blok)} className="py-14 sm:py-20 bg-warm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-10">
           <h2 className="text-2xl sm:text-3xl font-bold text-foreground mb-2">
-            Why Kaputei?
+            {blok.heading || "Why Kaputei?"}
           </h2>
         </div>
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-          {trustSignals.map((f) => (
-            <div key={f.title} className="text-center">
+          {blok.items.map((f) => (
+            <div {...storyblokEditable(f)} key={f._uid} className="text-center">
               <div className="inline-flex items-center justify-center w-14 h-14 bg-brand/10 text-brand rounded-2xl mb-4">
                 {iconSvgs[f.icon]}
               </div>
               <h3 className="font-bold text-foreground mb-1">{f.title}</h3>
-              <p className="text-sm text-foreground/60 leading-relaxed">
-                {f.description}
-              </p>
+              <p className="text-sm text-foreground/60 leading-relaxed">{f.description}</p>
             </div>
           ))}
         </div>
