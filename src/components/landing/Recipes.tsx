@@ -1,8 +1,10 @@
 "use client";
 
+import Link from "next/link";
 import { useState } from "react";
 import { FONT, PALETTE, SectionEyebrow } from "./atoms";
 import type { LandingContent } from "./types";
+import { findProductSlug } from "@/lib/products";
 
 export default function Recipes({ data }: { data: LandingContent["recipes"] }) {
   const [filter, setFilter] = useState<string>("All");
@@ -74,8 +76,11 @@ export default function Recipes({ data }: { data: LandingContent["recipes"] }) {
         </div>
 
         <div className="lp-recipes-grid">
-          {filtered.map((it) => (
-            <a key={it.title} href="#" className="lp-recipe-card" style={{ display: "block", textDecoration: "none", color: "inherit" }}>
+          {filtered.map((it) => {
+            const slug = findProductSlug(it.product);
+            const href = slug ? `/products/${slug}` : "#";
+            return (
+            <Link key={it.title} href={href} className="lp-recipe-card" style={{ display: "block", textDecoration: "none", color: "inherit" }}>
               <div
                 style={{
                   position: "relative",
@@ -157,8 +162,9 @@ export default function Recipes({ data }: { data: LandingContent["recipes"] }) {
               >
                 {it.desc}
               </p>
-            </a>
-          ))}
+            </Link>
+            );
+          })}
         </div>
       </div>
     </section>

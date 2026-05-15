@@ -1,0 +1,175 @@
+{
+  "carrefourSearchBase": "https://www.carrefour.ke/mafken/en/search?keyword=",
+  "items": [
+    {
+      "slug": "choma-sauce",
+      "name": "Choma Sauce",
+      "tagline": "The smoky soul of every Kenyan grill.",
+      "category": "Condiments",
+      "categoryId": "condiments",
+      "carrefourKeyword": "kaputei_choma",
+      "size": "250g",
+      "image": "https://kaputeishop.com/cdn/shop/files/Choma_Sauce_250g.jpg?width=900",
+      "description": [
+        "Brush it on, baste it on, mop it on. Choma sauce is built for fire — deep, smoky, just-enough heat that caramelises beautifully under the grill.",
+        "Real tomatoes from Naivasha, real chillies from Kirinyaga, slow-cooked in small batches until the flavour deepens. No artificial smoke flavouring — the depth comes from time, not chemicals."
+      ],
+      "ingredients": "Tomatoes, chillies, vinegar, sugar, garlic, onion, salt, spices.",
+      "tasteNotes": "Smoky · medium heat · slow-cooked",
+      "pairsWith": ["Nyama choma", "Grilled chicken", "Goat ribs", "Sausages"]
+    },
+    {
+      "slug": "barbecue-sauce",
+      "name": "Barbecue Sauce",
+      "tagline": "A proper backyard sauce — not too sweet, not too sharp.",
+      "category": "Condiments",
+      "categoryId": "condiments",
+      "carrefourKeyword": "kaputei_bbq",
+      "size": "250g",
+      "image": "https://kaputeishop.com/cdn/shop/files/BBQ_Sauce_Original_250g.jpg?width=900",
+      "description": [
+        "An everyday BBQ that holds up under heat without dominating the plate. We balance the sweetness against vinegar and smoke so it complements what you cook instead of covering it.",
+        "Works straight from the bottle or as a base — thin it with a little water for basting, mix it into mince for sliders."
+      ],
+      "ingredients": "Tomatoes, brown sugar, vinegar, onion, garlic, molasses, smoke, salt, spices.",
+      "tasteNotes": "Sweet-smoky · balanced · everyday",
+      "pairsWith": ["Burgers", "Ribs", "Wings", "Sausages", "Baked beans"]
+    },
+    {
+      "slug": "cheese-sauce",
+      "name": "Cheese Sauce",
+      "tagline": "Microwave for thirty seconds. Nacho night is sorted.",
+      "category": "Condiments",
+      "categoryId": "condiments",
+      "carrefourKeyword": "kaputei_cheese",
+      "size": "375g",
+      "image": "https://kaputeishop.com/cdn/shop/files/CheeseSauce375g.jpg?width=900",
+      "description": [
+        "A proper cheese sauce that pours, melts, and holds together. No clumps when you heat it, no weird separation when it cools.",
+        "Built for loaded fries, nachos, pasta bakes, and the kind of weeknight dinner that needs to land on the table in fifteen minutes."
+      ],
+      "ingredients": "Cheese, milk, cream, butter, flour, salt, mustard, spices.",
+      "tasteNotes": "Rich · mild · melts cleanly",
+      "pairsWith": ["Loaded fries", "Nachos", "Baked potatoes", "Broccoli", "Macaroni"]
+    },
+    {
+      "slug": "chilli-sauce",
+      "name": "Chilli Sauce",
+      "tagline": "Real fire from Kirinyaga chillies.",
+      "category": "Condiments",
+      "categoryId": "condiments",
+      "carrefourKeyword": "kaputei_chilli",
+      "size": "250g",
+      "image": "https://kaputeishop.com/cdn/shop/files/ChilliSauce250g.jpg?width=900",
+      "description": [
+        "A bright, hot chilli sauce made from African Bird's Eye and habanero peppers hand-picked in Kirinyaga. Heat-forward but not blunt — there's tomato and garlic underneath holding everything together.",
+        "Splash it on eggs, stir it through rice, add a spoon to soup. Use sparingly the first time."
+      ],
+      "ingredients": "Chillies, tomatoes, garlic, vinegar, salt, spices.",
+      "tasteNotes": "Hot · bright · sharp",
+      "pairsWith": ["Eggs", "Rice", "Soups", "Grilled meat", "Pizza"]
+    },
+    {
+      "slug": "premium-honey",
+      "name": "Premium Squeeze Honey",
+      "tagline": "Highland honey, slow-extracted, never blended.",
+      "category": "Honey",
+      "categoryId": "honey",
+      "carrefourKeyword": "kaputei_honey",
+      "size": "500g",
+      "image": "https://kaputeishop.com/cdn/shop/files/HoneyPremiumSqueeze500g.jpg?width=900",
+      "description": [
+        "Single-origin honey from highland apiaries between Nyeri and Meru. Slow-extracted and bottled without heat-treating, so the floral notes stay where they belong.",
+        "Never blended with sugar syrup, never stretched. What you taste is what the bees made."
+      ],
+      "ingredients": "100% Kenyan honey.",
+      "tasteNotes": "Floral · clean · long finish",
+      "pairsWith": ["Mandazi", "Toast", "Tea", "Yoghurt", "Cheese boards"]
+    },
+    {
+      "slug": "basil-pesto",
+      "name": "Basil Pesto",
+      "tagline": "Fresh basil from Limuru, cold-pressed, no shortcuts.",
+      "category": "Pasta Sauces",
+      "categoryId": "pasta",
+      "carrefourKeyword": "kaputei_pesto",
+      "size": "190g",
+      "image": "https://kaputeishop.com/cdn/shop/files/BasilPesto190g.jpg?width=900",
+      "description": [
+        "Greenhouse basil from Limuru, cut weekly and into the jar the same day. Cold-blended with olive oil, garlic, and parmesan so the leaves keep their colour and bite.",
+        "A generous spoon through pasta is the obvious move. It's also the answer to a bored sandwich or a tired piece of fish."
+      ],
+      "ingredients": "Fresh basil, olive oil, garlic, parmesan, pine nuts, salt.",
+      "tasteNotes": "Herbal · garlicky · bright",
+      "pairsWith": ["Pasta", "Sandwiches", "Roast vegetables", "Grilled fish", "Pizza"]
+    },
+    {
+      "slug": "strawberry-jam",
+      "name": "Strawberry Jam",
+      "tagline": "Slow-cooked, low-sugar, all fruit.",
+      "category": "Preserves",
+      "categoryId": "preserves",
+      "carrefourKeyword": "kaputei_jam",
+      "size": "400g",
+      "image": "https://kaputeishop.com/cdn/shop/files/StrawberryJam400g.jpg?width=900",
+      "description": [
+        "Whole strawberries cooked slowly with just enough sugar to set. You'll still find pieces of fruit in the jar — that's on purpose.",
+        "Toast in the morning, scones at four, a swirl through Greek yoghurt before bed."
+      ],
+      "ingredients": "Strawberries, sugar, lemon juice, pectin.",
+      "tasteNotes": "Fruity · low-sugar · spoonable",
+      "pairsWith": ["Toast", "Scones", "Mandazi", "Yoghurt", "Cheese boards"]
+    },
+    {
+      "slug": "passion-fruit-chutney",
+      "name": "Passion Fruit Chutney",
+      "tagline": "Sweet, sharp, and built for cheese.",
+      "category": "Preserves",
+      "categoryId": "preserves",
+      "carrefourKeyword": "kaputei_chutney",
+      "size": "360g",
+      "image": "https://kaputeishop.com/cdn/shop/files/PassionFruitChutney360g.jpg?width=900",
+      "description": [
+        "Passion fruit from Embu smallholders, cooked with onion, chilli, and vinegar into a sharp-sweet chutney that wakes up a cheese board.",
+        "Also excellent next to grilled pork, spooned onto a sausage, or stirred into a vinaigrette."
+      ],
+      "ingredients": "Passion fruit, sugar, onion, chilli, vinegar, ginger, salt.",
+      "tasteNotes": "Sweet-sharp · fruity · gentle heat",
+      "pairsWith": ["Cheese boards", "Roast pork", "Cold meats", "Sausages", "Crackers"]
+    },
+    {
+      "slug": "pickled-gherkins",
+      "name": "Pickled Gherkins",
+      "tagline": "Crunch, brine, a little fire.",
+      "category": "Pickles",
+      "categoryId": "pickles",
+      "carrefourKeyword": "kaputei_pickles",
+      "size": "300g",
+      "image": "https://kaputeishop.com/cdn/shop/files/PickledGherkins300g.jpg?width=900",
+      "description": [
+        "Small cucumbers, brined slowly with dill, garlic, and mustard seed. They keep their crunch because we don't rush the brine.",
+        "The crunch that makes a burger make sense. Also dice them into tartare, scatter on a charcuterie board, eat straight from the jar."
+      ],
+      "ingredients": "Gherkins, vinegar, water, salt, sugar, dill, garlic, mustard seed, peppercorns.",
+      "tasteNotes": "Crunchy · briny · dill-forward",
+      "pairsWith": ["Burgers", "Tartare", "Charcuterie", "Sandwiches", "Bloody Marys"]
+    },
+    {
+      "slug": "worcestershire-sauce",
+      "name": "Worcestershire Sauce",
+      "tagline": "Umami in a bottle — small splash, big difference.",
+      "category": "Condiments",
+      "categoryId": "condiments",
+      "carrefourKeyword": "kaputei_worcestershire",
+      "size": "250g",
+      "image": "https://kaputeishop.com/cdn/shop/files/WorcestershireSauce250g.jpg?width=900",
+      "description": [
+        "Anchovy, tamarind, molasses, vinegar — slow-fermented for that deep, salty-sweet umami punch you can't quite name but always recognise.",
+        "Stir it into stews, marinades, or a Bloody Mary. A few drops on a steak before grilling does more than you'd think."
+      ],
+      "ingredients": "Vinegar, molasses, tamarind, anchovy, onion, garlic, salt, spices.",
+      "tasteNotes": "Umami · salty-sweet · fermented",
+      "pairsWith": ["Steak", "Stews", "Marinades", "Bloody Marys", "Cottage pie"]
+    }
+  ]
+}
