@@ -17,7 +17,7 @@ export function getProductBySlug(slug: string): Product | undefined {
 }
 
 export function carrefourUrl(keyword: string): string {
-  return `${CARREFOUR_BASE}${keyword}`;
+  return `${CARREFOUR_BASE}${encodeURIComponent(keyword)}`;
 }
 
 export function reviewsForProduct(productName: string): ProductReview[] {

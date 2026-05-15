@@ -18,7 +18,7 @@ export default function BuyOnCarrefour({
   label,
 }: Props) {
   const p = PALETTE;
-  const url = `${base}${keyword}`;
+  const url = `${base}${encodeURIComponent(keyword)}`;
 
   const padding =
     size === "lg" ? "16px 28px" : size === "sm" ? "9px 14px" : "12px 22px";
